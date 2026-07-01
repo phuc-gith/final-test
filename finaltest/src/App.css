@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: white;
+  color: #333333;
+}
+
+.app {
+  width: 608px;
+  margin: 48px auto;
+
+}
+
+h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 42px;
+  color: black;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #bdbdbd;
+  margin-bottom: 18px;
+}
+
+.tabs button {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 0 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  position: relative;
+}
+
+.tabs button.active::after {
+  content: "";
+  position: absolute;
+  left: 28%;
+  right: 28%;
+  bottom: -1px;
+  height: 4px;
+  background: #2f80ed;
+  border-radius: 4px 4px 0 0;
+}
+
+.add-box {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.add-box input {
+  flex: 1;
+  height: 56px;
+  padding: 0 12px;
+  border: 1px solid #bdbdbd;
+  border-radius: 12px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.add-box input::placeholder {
+  color: #828282;
+}
+
+.add-box button {
+  width: 109px;
+  height: 56px;
+  border: none;
+  border-radius: 12px;
+  background: #2f80ed;
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(47, 128, 237, 0.4);
+  cursor: pointer;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.todo-item input {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #333333;
+}
+
+.delete-all {
+  display: block;
+  margin-left: auto;
+  margin-top: 35px;
+  width: 124px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  background: #eb5757;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.todo-item {
+  position: relative;
+}
+
+.delete-one {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #bdbdbd;
+  font-size: 18px;
+  cursor: pointer;
+}
